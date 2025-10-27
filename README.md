@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://www.instagram.com/iuryloop" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/iury-figueiredo-/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:iury.figueiredo.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="mailto:iuryloop04@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </p>
 
 Sou um **Desenvolvedor Full-Stack** graduando em **Matemática Computacional** pela **Universidade Federal de Sergipe (UFS)**. Essa formação me proporciona uma base sólida em lógica, criação de IAs, Computação Gráfica, algoritmos e raciocínio analítico — habilidades que aplico diariamente no desenvolvimento de sistemas eficientes e escaláveis.
