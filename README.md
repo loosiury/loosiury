@@ -29,7 +29,7 @@ O sistema é uma ferramenta robusta de controladoria, desenhada para gerenciar a
     * Desenvolvimento **Front-End** com **React**, criando interfaces dinâmicas e realizando a integração eficiente com as APIs do sistema.
     * Manutenção e otimização do **Banco de Dados (SQL)**.
     * Colaboração na visão de **Gerenciamento de Projeto**, auxiliando na definição de escopo e na priorização de *features*.
-* **Link de Acesso:** **[Sistema de Controladoria CAMEL](http://controladoriacamel.com.br:8080/login)**
+* **Link de Acesso:** **[Sistema de Controladoria CAMEL](https://controladoriacamel.com.br/login))**
 
 ---
 
