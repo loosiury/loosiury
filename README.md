@@ -26,7 +26,6 @@ Também participo de **Iniciação Científica (PIBIC/UFS)** na área de **Anál
 
 * 🎓 **Sistemas de Informação — Universidade Federal de Sergipe (UFS)**
 * 🔬 **Iniciação Científica — Análise Topológica de Dados (TDA)**
-* 🌎 **Software Engineering Specialization — HKUST, Hong Kong** *(em andamento)*
 * 💻 Desenvolvimento **Full-Stack** com `React`, `TypeScript` e `Python`
 * 🤖 Interesse em **Inteligência Artificial, Machine Learning e sistemas baseados em agentes**
 * 📊 Desenvolvimento de soluções para **automação, auditoria e análise de dados empresariais**
